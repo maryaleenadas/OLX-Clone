@@ -8,6 +8,7 @@ import SellButtonPlus from '../../Assets/SellButtonPlus'
 import { AuthContext, FirebaseContext } from '../../Store/FirebaseContext'
 import { signOut } from 'firebase/auth'
 import { useNavigate } from 'react-router'
+import { Link } from 'react-router'
 
 
 function Header() {
@@ -24,12 +25,12 @@ function Header() {
             </div>
             <div className="placeSearch">
                 <Search></Search>
-                <input type='text'/>
+                <input type='text' placeholder='Search city, area or locati'/>
                 <Arrow></Arrow>
             </div>
             <div className="productSearch">
                 <div className="input">
-                  <input type="text"  placeholder="Find car,mobile phone and more..." />
+                  <input type="text"  placeholder="Find Cars, Mobile Phones and more..." />
                 </div>
                <div className="searchAction">
                     <Search color="#ffffff"></Search>
@@ -43,8 +44,12 @@ function Header() {
             </div>
 
             <div className="loginPage">
-                <span>{ user ? `Welcome ${user.displayName} ` : 'LOGIN'}</span>
-                <hr/>
+               { user ?( 
+                <span> {user.displayName.replace(/^\w/, c => c.toUpperCase()) }</span>)
+                 :(
+                    <Link to="/login" className="loginLink">LOGIN</Link>
+                 )}
+                
             </div>
 
             <div className="logOut">

@@ -74,6 +74,7 @@
   height: 48px;
   display: flex;
   align-items: center;
+  cursor: pointer;
 }
 .language span {
   /* justify-content: space-between;
@@ -91,6 +92,9 @@
 }
 .loginPage a{
   text-decoration: none;
+}
+.logOut{
+  cursor: pointer;
 }
 .sellMenu{
     display: flex;

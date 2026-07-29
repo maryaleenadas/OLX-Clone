@@ -5,10 +5,10 @@ import Home from './Pages/Home'
 import SignupPage from './Pages/Signup'
 import Login from './Pages/Login'
 import Create from './Pages/Create'
-import View from './Pages/ViewPost'
 import { AuthContext, FirebaseContext } from './Store/FirebaseContext';
 import Post from './Store/viewContext'
 import { onAuthStateChanged } from 'firebase/auth';
+import ViewPost from './Pages/ViewPost';
 
 
 
@@ -36,7 +36,7 @@ useEffect( ()=> {
       <Route path='/signup'  element={<SignupPage />} />
       <Route path='/login'  element={<Login />} />
       <Route path='/create'  element={<Create />} />
-      <Route path='/view'  element={<View />} />
+      <Route path='/view'  element={<ViewPost />} />
 
           
       

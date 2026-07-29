@@ -15,17 +15,87 @@
 }
 
 .footerParentDiv .content  .list{
-    color: dimgrey;
+    color:#7A7A7A;
     font-weight: normal;
     font-size: 13px;
+   
+}
+p, ul {
+  padding-left: 0;
+  margin-left: 0;
+}
+ul {
+  list-style-type: none;  
+}
+.followUs {
+  margin-top: 1px;
 }
 
+.followUs p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.icons i {
+  font-size: 24px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.icons .fa-facebook {
+  color: #1877F2; /* Facebook blue */
+}
+
+.icons .fa-instagram {
+  color: #E4405F; /* Instagram pink/red */
+}
+
+.icons .fa-youtube {
+  color: #FF0000; /* YouTube red */
+}
+
+.icons .fa-twitter {
+  color: #1DA1F2; /* Twitter blue */
+}
+
+.icons .fa-whatsapp {
+  color: #25D366; /* WhatsApp green */
+}
+
+.icons .fa-linkedin {
+  color: #0077B5; /* LinkedIn blue */
+}
+
+/* Optional hover effect */
+.icons i:hover {
+  opacity: 0.8;
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+
+
+.downloadApps {
+  margin-top: 20px;
+  display: flex;
+}
+
+.downloadApps img {
+  height: 40px;
+  margin-right: 10px;
+}
+.footerextras{
+   display: flex;
+  flex-direction: column;  /* stack vertically */
+  align-items: flex-start; /* align to left */
+  margin-top: 10px;
+}
 .footerParentDiv .footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 10px;
-  background: #002f34;
+  background:  #063f8b;
   color: whitesmoke;
 }
 .footerParentDiv .footer p {

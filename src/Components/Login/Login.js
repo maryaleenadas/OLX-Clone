@@ -61,7 +61,7 @@ const handleLogin = async (e) => {
 
          </form>
 
-            <a href='123'> SignUp</a>
+            <a href='signup'> SignUp</a>
       </div>
     </div>
   )

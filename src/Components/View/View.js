@@ -2,36 +2,33 @@ import React,{useState, useContext, useEffect} from 'react'
 import './View.css'
 import { PostContext } from '../../Store/viewContext';
 import { FirebaseContext } from '../../Store/FirebaseContext';
-import { collection, query, where, getDocs } from 'firebase/firestore';
+import {doc, getDoc } from 'firebase/firestore';
 
 function View() {
 
   const [ userdetails, setUserDetails] = useState();
   const {postDetails } = useContext(PostContext);
   const {db} = useContext(FirebaseContext);
+console.log(postDetails)
 
   useEffect( ()=> {
-    const {userId} = postDetails
-    // db.collection('users').where('id','==', userId ).get().then( (res) => {
-    //   res.forEach(doc =>{
-    //     setUserDetails(doc.data())
-    //     console.log(userdetails)
-    //   })
-    // })
+    
+    if (!postDetails || !postDetails.userId) return; // guard clause
+   
     const fetchUser = async() => {
 
-      const view =query( collection( db, 'users'),
-      where( 'id','==', userId));
-
-      const res = await getDocs(view);
-      res.forEach(doc => {
-        setUserDetails(doc.data())
-      })
+      
+        const userRef = doc(db, 'users', postDetails.userId);
+        const userSnap = await getDoc(userRef);
+        if (userSnap.exists()) {
+          setUserDetails(userSnap.data());
+       }
+      
 
     }
     fetchUser();
 
-  },[postDetails,db])
+  },[db,postDetails])
 
 
 
@@ -43,16 +40,16 @@ function View() {
     <div className='viewParentDiv'>
        <div className="imageShowDiv">
         <img
-          src={postDetails.url}
+          src={postDetails?.imageUrl}
           alt=""
         />
       </div>
       <div className="rightSection">
         <div className="productDetails">
-          <p>&#x20B9; {postDetails.price} </p>
-          <span> {postDetails.category}</span>
-          <p> {postDetails.name}</p>
-          <span>{postDetails.createdAt}</span>
+          <p>&#x20B9; {postDetails?.price} </p>
+          <span> {postDetails?.name}</span>
+          <p> {postDetails?.description}</p>
+          <span>{postDetails?.category}</span>
         </div>
        { userdetails &&
         <div className="contactDetails">
