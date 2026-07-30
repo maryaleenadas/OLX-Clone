@@ -40,16 +40,16 @@ console.log(postDetails)
     <div className='viewParentDiv'>
        <div className="imageShowDiv">
         <img
-          src={postDetails?.imageUrl}
+          src={postDetails?.url}
           alt=""
         />
       </div>
       <div className="rightSection">
         <div className="productDetails">
-          <p>&#x20B9; {postDetails?.price} </p>
-          <span> {postDetails?.name}</span>
-          <p> {postDetails?.description}</p>
-          <span>{postDetails?.category}</span>
+          <p>&#x20B9; {postDetails.price} </p>
+          <span> {postDetails.name}</span>
+          <p> {postDetails.description}</p>
+          <span>{postDetails.category}</span>
         </div>
        { userdetails &&
         <div className="contactDetails">

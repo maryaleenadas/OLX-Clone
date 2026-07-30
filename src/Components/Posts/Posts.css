@@ -1,24 +1,50 @@
+.postParentDiv{
+padding-top: 30px;
+}
+
 .moreView {
-  margin: 16px 16px 24px;
+  margin: 60px 16px 24px;
   padding: 16px 16px 32px;
   background-color: #ebeeef;
   border-radius: 4px;
 }
 .heading {
+   
   display: flex;
   justify-content: space-between;
   align-items: center;
   width: 100%;
+  margin-bottom: 12px;             /* keeps cards from overlapping */
+  position: relative;
+  z-index: 2;          /* ensures heading stays above cards */
 }
-.heading :first-child {
+.moreView .heading {
+  position: relative;
+  z-index: 2;       /* keep heading above cards */
+  margin-bottom: 12px; /* space below heading */
+}
+
+.moreView .cards {
+  display: flex;       /* align cards horizontally */
+  flex-wrap: nowrap;   /* scroll horizontally */
+  overflow-x: auto;
+  padding-top: 10px;   /* push cards down */
+}
+
+.heading span:first-child {
   font-size: 24px;
   color: #002f34;
 }
-.heading :last-child {
-    font-size: 14px;
-    color: #002f34;
-}
 
+.heading span:last-child {
+  font-size: 14px;
+  color: #002f34;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px; /* spacing between cards */
+}
 .moreView .cards {
   white-space: nowrap;
   overflow-x: scroll;
@@ -26,6 +52,13 @@
 }
 .card {
   margin-right: 15px;
+   border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor:pointer;
+  background:#fff;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
   padding: 13px;
   max-width: 222px;
   width: 222px;
@@ -45,6 +78,7 @@
 }
 .card .image img {
   height: 100px;
+  object-fit: contain;
   max-width: 100%;
   max-height: 100%;
   min-height: 100%;
