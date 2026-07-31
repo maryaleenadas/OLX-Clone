@@ -1,5 +1,5 @@
 import React, {  useState , useContext} from 'react'
-import Logo from '../../olx-logo.png'
+import Logo from '../../xyz-logo.png'
 import './SignUp.css'
 import { FirebaseContext } from '../../Store/FirebaseContext';
 import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";

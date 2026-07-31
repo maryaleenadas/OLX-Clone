@@ -60,7 +60,7 @@
   position: relative;
   display: flex;
   cursor: pointer;
-  background-color: #1877F2;
+  background-color: #6b0b64;
   border-radius: 30px 30px 30px 30px;
 }
 .productSearch .searchAction svg {
@@ -93,6 +93,9 @@
 .loginPage a{
   text-decoration: none;
 }
+.loginLink,.logOut{
+  color:#6b0961;
+}
 .logOut{
   cursor: pointer;
 }
@@ -105,7 +108,7 @@
 }
 
 .sellMenu .top {
-  fill: #23e5db;
+  fill: #6b0961;
 }
 
 .sellMenu .left {
@@ -113,7 +116,7 @@
 }
 
 .sellMenu .right {
-  fill: #3a77ff;
+  fill: #0f5e16;
 }
  .sellMenu .sellMenuContent {
   display: flex;

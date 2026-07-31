@@ -12,10 +12,10 @@ function Footer() {
                 </div>
                 <div className="list">
                  <ul>
-                   <li>kolkata</li>
-                   <li>Mumbai</li>
+                   <li>Kochi</li>
+                   <li>Banglore</li>
                    <li>Chennai</li>
-                   <li>Pune</li>
+                   <li>Calicut</li>
                  </ul>
                 </div>
             </div>
@@ -40,8 +40,8 @@ function Footer() {
                 </div>
                 <div className="list">
                     <ul>
-                        <li>About OLXIndia</li>
-                        <li>Tech@Olx</li>
+                        <li>About XYZIndia</li>
+                        <li>Tech@Mmm</li>
                         <li>Careers </li>
                         <li>Blog</li>
                         
@@ -51,7 +51,7 @@ function Footer() {
 
             <div>
                 <div className="heading">
-                    <p>OLX</p>
+                    <p>XYZ</p>
                 </div>
                 <div className="list">
                     <ul>
@@ -107,7 +107,8 @@ function Footer() {
 
         <div className="footer">
             <p className="">Help-Sitemap</p>
-            <p className="">All rights reserved © 2006-2026 OLX</p>
+            <p className="">This is a student project for learning purposes. Not affiliated with OLX.</p>
+            <p className="">All rights reserved © 2006-2026 XYZ</p>
         </div>
       
     </div>
