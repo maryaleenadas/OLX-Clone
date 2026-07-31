@@ -1,6 +1,6 @@
 import React, {useState,useContext} from 'react'
 import './Login.css'
-import Logo from '../../olx-logo.png'
+import Logo from '../../xyz-logo.png'
 import { FirebaseContext } from '../../Store/FirebaseContext';
 import { signInWithEmailAndPassword } from "firebase/auth";
 import { useNavigate } from 'react-router';

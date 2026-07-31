@@ -1,6 +1,6 @@
 import React, { useContext } from 'react'
 import './Header.css'
-import OlxLogo from '../../Assets/OlxLogo'
+import XyzLogo from '../../Assets/XyzLogo'
 import Search from '../../Assets/Search'
 import Arrow from '../../Assets/Arrow'
 import SellButton from '../../Assets/SellButton'
@@ -21,7 +21,7 @@ function Header() {
     <div className='headerParentDiv'>
         <div className="headerChildDiv">
             <div className="brandName">
-                <OlxLogo color="#1877F2"></OlxLogo>
+                <XyzLogo ></XyzLogo>
             </div>
             <div className="placeSearch">
                 <Search></Search>
